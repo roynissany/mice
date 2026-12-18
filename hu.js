@@ -173,7 +173,7 @@ window.BPC_HU = {
 "A 4-star hotel": "Négycsillagos szálloda",
 "with TRACK view.": "kilátással a PÁLYÁRA.",
 "140 rooms inside the facility. Delegates walk from the lobby to the hall - no shuttle, no 7am convoy, no one lost on the way.<br><br>A wellness floor with hot tubs and saunas, and a Technogym fitness room, both open daily.": "140 szoba a létesítményen belül. A résztvevők a lobbiból sétálnak át a terembe - nincs transzfer, nincs reggel hétkor induló konvoj, senki sem téved el útközben.<br><br>Wellness-szint jakuzzikkal és szaunákkal, valamint Technogym fitneszterem - mindkettő naponta nyitva.",
-"<strong>50+ additional hotels</strong> within 1-15 km of the gate, across every category. Just a 25 mins drive for 5-star hotels and vibrant nightlife on the shores of Balatonfüred.": "<strong>Több mint 50 további szálloda</strong> a helyszíntől 1-15 km-re, minden kategóriában. Balatonfüred tóparti ötcsillagos szállodái és pezsgő éjszakai élete mindössze 25 perc autóútra várják a vendégeket.",
+"<strong>50+ additional hotels</strong> within 1-15 km of the gate, across every category. A beautiful 35-minute drive along the lake shore to the 5-star hotels and vibrant nightlife of Balatonfüred.": "<strong>Több mint 50 további szálloda</strong> a helyszíntől 1-15 km-re, minden kategóriában. Balatonfüred tóparti ötcsillagos szállodái és pezsgő éjszakai élete 35 perc autóútra, gyönyörű parti úton várják a vendégeket.",
 "More Info": "További információ",
 "Track-View Room": "Pályára néző szoba",
 "The Grand Lobby": "A nagy lobbi",
